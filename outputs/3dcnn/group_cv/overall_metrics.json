@@ -1,0 +1,56 @@
+{
+    "patch": {
+        "level": "patch",
+        "observations": 2064,
+        "accuracy": 0.5910852713178295,
+        "balanced_accuracy": 0.5910852713178295,
+        "f1": 0.564499484004128,
+        "roc_auc": 0.6386879544498528,
+        "confusion_matrix": [
+            [
+                673,
+                359
+            ],
+            [
+                485,
+                547
+            ]
+        ]
+    },
+    "leaf": {
+        "level": "leaf",
+        "observations": 172,
+        "accuracy": 0.627906976744186,
+        "balanced_accuracy": 0.627906976744186,
+        "f1": 0.6097560975609756,
+        "roc_auc": 0.7260681449432125,
+        "confusion_matrix": [
+            [
+                58,
+                28
+            ],
+            [
+                36,
+                50
+            ]
+        ]
+    },
+    "pot": {
+        "level": "pot",
+        "observations": 36,
+        "accuracy": 0.7777777777777778,
+        "balanced_accuracy": 0.7777777777777778,
+        "f1": 0.7777777777777778,
+        "roc_auc": 0.8611111111111112,
+        "confusion_matrix": [
+            [
+                14,
+                4
+            ],
+            [
+                4,
+                14
+            ]
+        ]
+    }
+}

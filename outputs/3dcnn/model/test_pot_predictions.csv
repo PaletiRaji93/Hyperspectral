@@ -1,0 +1,7 @@
+Pot,Disease_Label,Treatment,Infected_Probability,Leaf_Count
+14,1,Infected,0.5247846283333333,3
+21,1,Infected,0.46226021361111114,3
+23,0,Non-infected,0.40621983777777776,3
+29,0,Non-infected,0.43344958930555544,6
+31,1,Infected,0.5254770366666667,6
+35,0,Non-infected,0.4063591111111111,6

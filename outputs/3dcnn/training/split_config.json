@@ -1,0 +1,52 @@
+{
+    "random_seed": 42,
+    "train_pots": [
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "20",
+        "22",
+        "24",
+        "25",
+        "26",
+        "27",
+        "30",
+        "32",
+        "34",
+        "36",
+        "37",
+        "38",
+        "39",
+        "41",
+        "43",
+        "44",
+        "45",
+        "46",
+        "47",
+        "48"
+    ],
+    "validation_pots": [
+        "13",
+        "28",
+        "33",
+        "40",
+        "42"
+    ],
+    "test_pots": [
+        "14",
+        "21",
+        "23",
+        "29",
+        "31",
+        "35"
+    ],
+    "split_strategy": "Stratified pot-level split",
+    "normalization": "Per-band mean and standard deviation from training patches only",
+    "patch_shape": [
+        216,
+        11,
+        11
+    ]
+}
