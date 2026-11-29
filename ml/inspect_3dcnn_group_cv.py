@@ -4,34 +4,49 @@ from pathlib import Path
 
 output_dir = Path("outputs/3dcnn/group_cv")
 
-files = [
-    "oof_pot_predictions.csv",
-    "oof_leaf_predictions.csv",
-    "fold_metrics.csv",
-    "training_history.csv",
-]
+# 1. Inspect pot predictions
+pot_file = output_dir / "oof_pot_predictions.csv"
+pot_df = pd.read_csv(pot_file)
 
-for filename in files:
-    file_path = output_dir / filename
+print("\n" + "=" * 70)
+print("POT-LEVEL PREDICTIONS")
+print("=" * 70)
 
-    print("\n" + "=" * 80)
-    print(f"FILE: {filename}")
-    print("=" * 80)
+print("\nAll pot predictions:")
+print(pot_df.to_string(index=False))
 
-    df = pd.read_csv(file_path)
+print("\nIncorrectly classified pots:")
+incorrect_pots = pot_df[pot_df["y_true"] != pot_df["y_pred"]]
+print(incorrect_pots.to_string(index=False))
 
-    print("\nColumns:")
-    print(df.columns.tolist())
+# 2. Inspect leaf predictions
+leaf_file = output_dir / "oof_leaf_predictions.csv"
+leaf_df = pd.read_csv(leaf_file)
 
-    print("\nFirst 10 rows:")
-    print(df.head(10).to_string(index=False))
+print("\n" + "=" * 70)
+print("LEAF-LEVEL PREDICTIONS")
+print("=" * 70)
 
-    if filename == "oof_pot_predictions.csv":
-        print("\nIncorrectly classified pots:")
-        if "True_Label" in df.columns and "Predicted_Label" in df.columns:
-            incorrect = df[df["True_Label"] != df["Predicted_Label"]]
-            print(incorrect.to_string(index=False))
-        else:
-            print("Check the column names above for actual and predicted labels.")
+print("\nIncorrectly classified leaves:")
+incorrect_leaves = leaf_df[leaf_df["y_true"] != leaf_df["y_pred"]]
+print(incorrect_leaves.to_string(index=False))
 
-print("\nInspection completed.")
+# 3. Inspect fold metrics
+fold_file = output_dir / "fold_metrics.csv"
+fold_df = pd.read_csv(fold_file)
+
+print("\n" + "=" * 70)
+print("FOLD METRICS")
+print("=" * 70)
+print(fold_df.to_string(index=False))
+
+# 4. Inspect training history
+history_file = output_dir / "training_history.csv"
+history_df = pd.read_csv(history_file)
+
+print("\n" + "=" * 70)
+print("TRAINING HISTORY")
+print("=" * 70)
+print(history_df.to_string(index=False))
+
+print("\nInspection completed successfully.")
