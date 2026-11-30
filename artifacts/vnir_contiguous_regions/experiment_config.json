@@ -1,0 +1,43 @@
+{
+    "regions": {
+        "VNIR_600_680": [
+            600,
+            680
+        ],
+        "VNIR_620_690": [
+            620,
+            690
+        ],
+        "VNIR_630_700": [
+            630,
+            700
+        ],
+        "VNIR_650_700": [
+            650,
+            700
+        ],
+        "VNIR_600_750": [
+            600,
+            750
+        ],
+        "VNIR_550_700": [
+            550,
+            700
+        ],
+        "FULL_VNIR": null
+    },
+    "svm": {
+        "kernel": "rbf",
+        "C": 1.0,
+        "gamma": "scale",
+        "class_weight": "balanced"
+    },
+    "evaluation": {
+        "folds": 5,
+        "grouping": "Pot",
+        "training_unit": "Leaf",
+        "evaluation_unit": "Pot",
+        "aggregation": "Mean leaf decision score per pot",
+        "decision_threshold": 0
+    }
+}

@@ -1,0 +1,34 @@
+{
+    "model": "Hybrid 3D-CNN + Vision Transformer",
+    "evaluation": "Five-fold pot-grouped cross-validation",
+    "fold_assignments": "Reused from existing 3D-CNN OOF predictions",
+    "patch_metrics": {
+        "Accuracy": 0.6472868217054264,
+        "Balanced_Accuracy": 0.6472868217054264,
+        "Precision": 0.6420560747663552,
+        "Recall": 0.6656976744186046,
+        "F1": 0.653663177925785,
+        "ROC_AUC": 0.676048614866895
+    },
+    "leaf_metrics": {
+        "Accuracy": 0.7093023255813954,
+        "Balanced_Accuracy": 0.7093023255813953,
+        "Precision": 0.7,
+        "Recall": 0.7325581395348837,
+        "F1": 0.7159090909090909,
+        "ROC_AUC": 0.7505408328826392
+    },
+    "pot_metrics": {
+        "Accuracy": 0.75,
+        "Balanced_Accuracy": 0.75,
+        "Precision": 0.7142857142857143,
+        "Recall": 0.8333333333333334,
+        "F1": 0.7692307692307693,
+        "ROC_AUC": 0.8240740740740741
+    },
+    "number_of_pots": 36,
+    "number_of_leaves": 172,
+    "number_of_patches": 2064,
+    "threshold": 0.5,
+    "training_augmentation": true
+}

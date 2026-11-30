@@ -1,0 +1,19 @@
+{
+    "model": "Hybrid 3D-CNN + Vision Transformer",
+    "framework": "PyTorch",
+    "input_dataset": "E:\\Infotact_projects\\Hyperspectral\\outputs\\3dcnn\\vnir_patches.npy",
+    "number_of_patches": 2064,
+    "number_of_pots": 36,
+    "number_of_leaves": 3,
+    "spectral_bands": 216,
+    "patch_size": [
+        11,
+        11
+    ],
+    "epochs": 40,
+    "batch_size": 8,
+    "learning_rate": 0.001,
+    "device": "cpu",
+    "trainable_parameters": 91746,
+    "training_accuracy_is_independent_test": false
+}

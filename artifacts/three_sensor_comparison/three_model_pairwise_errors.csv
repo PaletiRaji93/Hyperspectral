@@ -1,0 +1,4 @@
+Model_A,Model_B,A_correct_B_wrong,B_correct_A_wrong
+VNIR_ONLY,SWIR_ONLY,7,5
+VNIR_ONLY,VNIR_SWIR,4,2
+SWIR_ONLY,VNIR_SWIR,4,4

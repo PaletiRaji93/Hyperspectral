@@ -1,0 +1,3 @@
+Sensor,Pixels,Bands,Wavelength_Min_nm,Wavelength_Max_nm,Data_Type
+VNIR,57332,216,411.36002,993.1721,uint16
+SWIR,7558,256,964.1813,2494.3884,uint16
