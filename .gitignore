@@ -222,3 +222,20 @@ hyperenv/
 dataset/
 # Hyperspectral dataset - keep locally, don't upload to GitHub
 /dataset/
+
+
+# Generated hyperspectral training arrays
+outputs/**/*.npy
+
+# Generated model artifacts
+outputs/**/*.pt
+outputs/**/*.pth
+outputs/**/*.h5
+outputs/**/*.keras
+
+# Training checkpoints
+outputs/**/checkpoints/
+
+# Python cache
+__pycache__/
+*.py[cod]
